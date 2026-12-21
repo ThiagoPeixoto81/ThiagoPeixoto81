@@ -1,11 +1,42 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=2EA043&center=true&vCenter=true&width=700&lines=Hi,+I'm+Thiago+Peixoto+%F0%9F%91%8B;Web+Development+%7C+Python+%7C+Automation;IT+Technician+%40+UFAL+Campus+Arapiraca;Co-founder+%40+Eve+Forecasting" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=000000&center=true&vCenter=true&width=700&lines=Hi,+I'm+Thiago+Peixoto+%F0%9F%91%8B;Web+Development+%7C+Python+%7C+Automation;IT+Technician+%40+UFAL+Campus+Arapiraca;Co-founder+%40+Eve+Forecasting" alt="Typing SVG" />
 
 **IT Technician at UFAL – Campus Arapiraca** · **Co-founder of Eve Forecasting**
 📍 Arapiraca, Alagoas, Brazil
 
 </div>
+
+---
+
+## 👤 About Me
+
+I hold a technical degree in Systems Development from the Federal Institute of Alagoas (IFAL) and am completing a bachelor's degree in Systems Analysis and Development at Estácio.
+
+At 19, I took a public-service position as an IT Technician at the Federal University of Alagoas (UFAL), Arapiraca Campus, where I work today.
+
+For most of my career, I worked mainly on front-end development with React. Over the past year, I have been focusing on data science and machine learning.
+
+---
+
+## 🎓 Education
+
+- **Bachelor's degree in Systems Analysis and Development** · Estácio *(in progress)*
+- **Technical degree in Systems Development** · Federal Institute of Alagoas (IFAL)
+
+---
+
+## 💼 Experience
+
+- **IT Technician** · Federal University of Alagoas (UFAL), Arapiraca Campus *(current)*
+- **Co-founder** · Eve Forecasting
+
+---
+
+## 🔭 Currently Focusing On
+
+- 📈 Data Science
+- 🤖 Machine Learning
 
 ---
 
