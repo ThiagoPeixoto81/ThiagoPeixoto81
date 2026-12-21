@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=000000&center=true&vCenter=true&width=700&lines=Hi,+I'm+Thiago+Peixoto+%F0%9F%91%8B;Web+Development+%7C+Python+%7C+Automation;IT+Technician+%40+UFAL+Campus+Arapiraca;Co-founder+%40+Eve+Forecasting" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=FF0000&center=true&vCenter=true&width=700&lines=Hi,+I'm+Thiago+Peixoto+%F0%9F%91%8B;Web+Development+%7C+Python+%7C+Automation;IT+Technician+%40+UFAL+Campus+Arapiraca;Co-founder+%40+Eve+Forecasting" alt="Typing SVG" />
 
 **IT Technician at UFAL – Campus Arapiraca** · **Co-founder of Eve Forecasting**
 📍 Arapiraca, Alagoas, Brazil
